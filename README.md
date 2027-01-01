@@ -29,7 +29,7 @@
 
 ## 下载
 
-请在本仓库的 [Releases](https://github.com/HITSIA-Brac/HITSIA-PhotoFocus/releases/latest) 下载 Windows 单文件 EXE。Windows x64 用户可直接运行，无需另外安装 Python。首次启动需要几秒解包运行所需组件。
+请在本仓库的 [Releases](https://github.com/HITSIA-Brac/PhotoFocus/releases/latest) 下载 Windows 单文件 EXE。Windows x64 用户可直接运行，无需另外安装 Python。首次启动需要几秒解包运行所需组件。
 
 ## 主要功能
 
