@@ -1,10 +1,10 @@
-# HITSIA 局部放大 · PhotoFocus V1.0
+# PhotoFocus · 局部放大 V1.0
 
-由 HITSIA 制作的 Windows 本地摄影选片和局部放大工具。
+面向摄影爱好者的 Windows 本地照片筛选和局部放大工具。
 
-## 开发者的话
+## 项目背景
 
-我是 HITSIA，一名完全没有编程基础的摄影爱好者。这个项目源于我自己的选片需求，我负责提出功能、实际试用和反复反馈，代码实现、性能优化及打包均借助 AI 完成。希望这个小工具也能帮助有相同需求的摄影爱好者。
+项目由一位完全没有编程基础的摄影爱好者，根据实际选片需求、反复试用和反馈，借助 AI 完成代码开发、性能优化与打包。
 
 ## 快速选片的优势
 
@@ -29,7 +29,7 @@
 
 ## 下载
 
-请在本仓库的 [Releases](https://github.com/HITSIA-Brac/HITSIA-PhotoFocus/releases/latest) 下载 `HITSIA_PhotoFocus_V1.0.exe`。Windows x64 用户可直接运行，无需另外安装 Python。首次启动需要几秒解包运行所需组件。
+请在本仓库的 [Releases](https://github.com/HITSIA-Brac/HITSIA-PhotoFocus/releases/latest) 下载 Windows 单文件 EXE。Windows x64 用户可直接运行，无需另外安装 Python。首次启动需要几秒解包运行所需组件。
 
 ## 主要功能
 
@@ -51,9 +51,7 @@
 
 ## 文件校验
 
-`HITSIA_PhotoFocus_V1.0.exe`
-
-SHA-256
+Windows x64 EXE 的 SHA-256
 
 ```text
 d6089c495164b40840e5be79eb90d1b4d53905bbd3cb67c192241513a0a6f74b
